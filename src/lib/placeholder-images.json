@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "daft-punk-artist",
+      "description": "Daft Punk artist photo",
+      "imageUrl": "https://images.unsplash.com/photo-1723913228439-d5601fc36894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtdXNpY2lhbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDUzOTE0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musician portrait"
+    },
+    {
+      "id": "discovery-album",
+      "description": "Daft Punk Discovery album art",
+      "imageUrl": "https://images.unsplash.com/photo-1747942748078-074ed41dc23c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGNocm9tZXxlbnwwfHx8fDE3NjQ2NDg1NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract chrome"
+    },
+    {
+      "id": "random-access-memories-album",
+      "description": "Daft Punk RAM album art",
+      "imageUrl": "https://images.unsplash.com/photo-1616155438030-348dc6446258?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVsbWV0cyUyMGRpc2NvfGVufDB8fHx8MTc2NDY0ODU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "helmets disco"
+    },
+    {
+      "id": "homework-album",
+      "description": "Daft Punk Homework album art",
+      "imageUrl": "https://images.unsplash.com/photo-1695131022208-78bd3133871f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYWJyaWMlMjB0ZXh0dXJlfGVufDB8fHx8MTc2NDU3NjMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric texture"
+    },
+    {
+      "id": "justice-artist",
+      "description": "Justice artist photo",
+      "imageUrl": "https://images.unsplash.com/photo-1590678600630-0505618e95f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZHVvJTIwZWxlY3Ryb25pY3xlbnwwfHx8fDE3NjQ2NDg1NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "duo electronic"
+    },
+    {
+      "id": "cross-album",
+      "description": "Justice Cross album art",
+      "imageUrl": "https://images.unsplash.com/photo-1762337371111-b4c6197f82eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjcm9zcyUyMHN0b25lfGVufDB8fHx8MTc2NDY0ODU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cross stone"
+    },
+    {
+      "id": "avd-album",
+      "description": "Justice AVD album art",
+      "imageUrl": "https://images.unsplash.com/photo-1601036572102-f8cd483c9518?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVuaW0lMjBqYWNrZXR8ZW58MHx8fHwxNzY0NjA0NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim jacket"
+    },
+    {
+      "id": "lcd-soundsystem-artist",
+      "description": "LCD Soundsystem artist photo",
+      "imageUrl": "https://images.unsplash.com/photo-1604514288114-3851479df2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYW5kJTIwYmxhY2t8ZW58MHx8fHwxNzY0NjQ4NTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band black"
+    },
+    {
+      "id": "sound-of-silver-album",
+      "description": "LCD Soundsystem Sound of Silver album art",
+      "imageUrl": "https://images.unsplash.com/photo-1483821838526-8d9756a6e1ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaXNjbyUyMGJhbGx8ZW58MHx8fHwxNzY0NjQ4NTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "disco ball"
+    },
+    {
+      "id": "this-is-happening-album",
+      "description": "LCD Soundsystem This is Happening album art",
+      "imageUrl": "https://images.unsplash.com/photo-1625053705384-cdd21652b1ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBqdW1waW5nfGVufDB8fHx8MTc2NDY0ODU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man jumping"
+    },
+    {
+      "id": "parcels-artist",
+      "description": "Parcels artist photo",
+      "imageUrl": "https://images.unsplash.com/photo-1742416578859-4bc5827b3a72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFuZCUyMHZpbnRhZ2V8ZW58MHx8fHwxNzY0NjQ4NTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band vintage"
+    },
+    {
+      "id": "parcels-album",
+      "description": "Parcels self-titled album art",
+      "imageUrl": "https://images.unsplash.com/photo-1700374377059-d23a6a1244dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzZXJ0JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2NDYwNjk5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert landscape"
+    },
+    {
+      "id": "limperatrice-album",
+      "description": "L'Impératrice Tako Tsubo album art",
+      "imageUrl": "https://images.unsplash.com/photo-1761983873009-3ba809ef1d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvY3RvcHVzJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc2NDY0ODU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "octopus illustration"
+    },
+    {
+      "id": "roosevelt-album",
+      "description": "Roosevelt self-titled album art",
+      "imageUrl": "https://images.unsplash.com/photo-1564495567328-d011bda2c989?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZW9uJTIwY29sb3JzfGVufDB8fHx8MTc2NDY0ODU2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon colors"
+    },
+    {
+      "id": "breakbot-album",
+      "description": "Breakbot By Your Side album art",
+      "imageUrl": "https://images.unsplash.com/photo-1582125169804-bc28f3ecf7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YXRlcmNvbG9yJTIwcGFpbnRpbmd8ZW58MHx8fHwxNzY0NTU1MjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "watercolor painting"
+    },
+    {
+      "id": "phoenix-album",
+      "description": "Phoenix Wolfgang Amadeus Phoenix album art",
+      "imageUrl": "https://images.unsplash.com/photo-1692856554607-79971f9a05a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYW5keSUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NjQ2NDg1NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "candy illustration"
+    }
+  ]
 }
