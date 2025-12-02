@@ -58,7 +58,8 @@ function TopArtists() {
     getArtistById("daft-punk"),
     getArtistById("justice"),
     getArtistById("lcd-soundsystem"),
-    getArtistById("parcels")
+    getArtistById("parcels"),
+    getArtistById("phoenix"),
   ].filter(Boolean);
 
   return (
