@@ -47,6 +47,34 @@ export const artists: Artist[] = [
     bio: 'Parcels are an Australian electropop and disco-soul band from Byron Bay, Australia, formed in 2014. Now based in Berlin, Germany, the band\'s line-up is composed of Louie Swain, Patrick Hetherington, Noah Hill, Anatole "Toto" Serret, and Jules Crommelin.',
     imageUrl: 'parcels-artist',
     topTracks: ['parcels-01', 'parcels-02']
+  },
+  {
+    id: 'limperatrice',
+    name: 'L\'Impératrice',
+    bio: 'L\'Impératrice is a French pop and nu-disco band, founded in Paris in 2012.',
+    imageUrl: 'limperatrice-artist',
+    topTracks: ['limperatrice-01']
+  },
+  {
+    id: 'roosevelt',
+    name: 'Roosevelt',
+    bio: 'Marius Lauber, known professionally as Roosevelt, is a German singer, songwriter and producer from Viersen.',
+    imageUrl: 'roosevelt-artist',
+    topTracks: ['roosevelt-01']
+  },
+  {
+    id: 'breakbot',
+    name: 'Breakbot',
+    bio: 'Thibaut Berland, known by his stage name Breakbot, is a French producer and DJ.',
+    imageUrl: 'breakbot-artist',
+    topTracks: ['breakbot-01']
+  },
+  {
+    id: 'phoenix',
+    name: 'Phoenix',
+    bio: 'Phoenix is a French indie pop band from Versailles, France, consisting of Thomas Mars, Deck d\'Arcy, Christian Mazzalai and Laurent Brancowitz.',
+    imageUrl: 'phoenix-artist',
+    topTracks: ['phoenix-01']
   }
 ];
 
