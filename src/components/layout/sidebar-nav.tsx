@@ -23,7 +23,7 @@ export function SidebarNav() {
     <>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-            <Button variant="ghost" size="icon" className="md:hidden">
+            <Button variant="ghost" size="icon" className="md:hidden" asChild>
                 <SidebarTrigger />
             </Button>
             <Link href="/" className="flex items-center gap-2 font-headline text-2xl text-primary">
