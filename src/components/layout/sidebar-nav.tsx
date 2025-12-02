@@ -23,9 +23,7 @@ export function SidebarNav() {
     <>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-            <Button variant="ghost" size="icon" className="md:hidden" asChild>
-                <SidebarTrigger />
-            </Button>
+            <SidebarTrigger className="md:hidden" />
             <Link href="/" className="flex items-center gap-2 font-headline text-2xl text-primary">
                 <Music2 className="w-8 h-8" />
                 <span className="group-data-[collapsible=icon]:hidden">Tune Track</span>
